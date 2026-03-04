@@ -1,0 +1,19 @@
+# dataset
+data/
+generation_false_ng/dtd/
+fpc-data-clean/
+
+# training outputs
+script/checkpoints_residual/
+script/runs/
+cpr_retrieval_module/log/
+
+# pretrained weights
+script/resnet50_a1_0-14fe96d1.pth
+
+# common deep learning ignores
+*.pth
+*.pt
+*.npy
+__pycache__/
+*.pyc
